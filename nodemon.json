@@ -1,0 +1,5 @@
+{
+  "watch": ["main.js", "config.js", "features", "handlers", "plugin"],
+  "ignore": ["session.json", "*.log", "node_modules"],
+  "ext": "js json"
+}
